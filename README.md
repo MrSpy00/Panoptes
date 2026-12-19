@@ -7,11 +7,11 @@
 ### Standalone On-Device Biometric & Deep Open-Source Intelligence (OSINT) Mobile Platform
 
 <p align="center">
-  <a href="#-türkçe-dokümantasyon">
+  <a href="#turkce-dokumantasyon">
     <img src="assets/branding/flag_tr.svg" alt="TR" width="22" valign="middle" /> <b>Türkçe Dokümantasyon (Tam Rehber)</b>
   </a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="#-english-documentation">
+  <a href="#english-documentation">
     <img src="assets/branding/flag_en.svg" alt="EN" width="22" valign="middle" /> <b>English Documentation (Full Guide)</b>
   </a>
 </p>
@@ -31,6 +31,7 @@
 
 ---
 
+<a id="turkce-dokumantasyon"></a>
 # <img src="assets/branding/flag_tr.svg" alt="TR" width="28" valign="middle" /> Türkçe Dokümantasyon
 
 ## 1. Vizyon & Mitolojik Köken (Argos Panoptes)
@@ -134,6 +135,7 @@ Hazır derlenmiş **Release APK** ve **Debug APK** paketlerini doğrudan [**GitH
 ---
 ---
 
+<a id="english-documentation"></a>
 # <img src="assets/branding/flag_en.svg" alt="EN" width="28" valign="middle" /> English Documentation
 
 ## 1. Vision & Mythological Origin (Argos Panoptes)
