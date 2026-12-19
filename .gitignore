@@ -77,3 +77,9 @@ Desktop.ini
 *.swo
 *~
 *.log
+
+# Added by repository hygiene pass
+node_modules/
+__pycache__/
+*.pyc
+dist/
